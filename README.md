@@ -13,12 +13,19 @@ London, Paris, New York, Toronto, Dhaka, Dubai, Tokyo, Sydney, Cape Town, and Sa
 ## Key features
 
 Real-world weather API integration
+
 Multi-city ETL pipeline
+
 Data cleaning and transformation
+
 Relational database storage
+
 SQL-based analytical queries and KPIs
+
 Interactive weather dashboards
+
 City, country and continent-level comparisons
+
 Temperature, precipitation and wind-speed analysis
 
 ## Skills Demonstrated
