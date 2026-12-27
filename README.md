@@ -1,10 +1,25 @@
 # WeatherFlow Analytics — Multi-City End-to-End ETL & Dashboard Project
 
-A complete Python → SQL → Dashboard project using Open-Meteo weather data for 10 global cities across Europe, Asia, Africa, North America, South America, and Oceania.
+Developed an end-to-end global weather analytics platform integrating the Open-Meteo REST API, Python, Pandas, SQL, SQLite and Streamlit.
+
+The platform processes weather forecast data across 10 international cities and six continents, implementing ETL pipelines, data transformation, relational database storage, analytical SQL queries and interactive dashboards.
+
+The project demonstrates practical skills in data engineering, business intelligence, API integration, data visualisation and analytics storytelling.
 
 ## Cities Included
 
 London, Paris, New York, Toronto, Dhaka, Dubai, Tokyo, Sydney, Cape Town, and Sao Paulo.
+
+## Key features
+
+Real-world weather API integration
+Multi-city ETL pipeline
+Data cleaning and transformation
+Relational database storage
+SQL-based analytical queries and KPIs
+Interactive weather dashboards
+City, country and continent-level comparisons
+Temperature, precipitation and wind-speed analysis
 
 ## Skills Demonstrated
 
@@ -70,4 +85,5 @@ Technologies: Python, SQL, Pandas, SQLite, SQLAlchemy, REST API, Streamlit, Plot
 This project complements your existing AI and telecommunications portfolio by demonstrating traditional data engineering, SQL and Business Intelligence skills, making it particularly relevant to Data Analyst, BI Analyst and Junior Data Engineer positions.
 
 **Future improvements**
-Historical Weather Data Integration next, because analysing historical data alongside forecasts will make this a considerably stronger data analytics portfolio project.
+Historical Weather Data Integration next, because analysing historical data alongside forecasts will make this a considerably stronger data analytics portfolio project. Future enhancements include historical data integration, PostgreSQL, Apache Airflow, machine learning forecasting and cloud deployment.
+
