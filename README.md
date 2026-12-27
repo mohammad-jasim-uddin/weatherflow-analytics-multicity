@@ -10,6 +10,34 @@ London, Paris, New York, Toronto, Dhaka, Dubai, Tokyo, Sydney, Cape Town, and Sa
 
 Python, Pandas, REST API integration, ETL, SQL, SQLite, Streamlit, Plotly, dashboarding, country-level analytics, continent-level analytics, analytics storytelling.
 
+## Architecture Diagram
+```mermaid
+flowchart TD
+    A[Open-Meteo REST API] --> B[10 Global Cities]
+    B --> C[Python Data Extraction]
+    C --> D[Pandas Data Transformation]
+    D --> E[SQLite Database]
+    E --> F[SQL Analytics and KPIs]
+    F --> G[Streamlit Dashboard]
+    G --> H[City Comparison]
+    G --> I[Country Comparison]
+    G --> J[Continent Comparison]
+```
+```mermaid
+flowchart TD
+    A[Open-Meteo REST API] --> B[10 Global Cities]
+    B --> C[Python Data Extraction]
+    C --> D[Pandas Data Transformation]
+    D --> E[SQLite Database]
+    E --> F[SQL Analytics and KPIs]
+    F --> G[Streamlit Dashboard]
+    G --> H[City Comparison]
+    G --> I[Country Comparison]
+    G --> J[Continent Comparison]
+```
+
+
+
 ## Architecture
 
 ```text
