@@ -23,20 +23,6 @@ flowchart TD
     G --> I[Country Comparison]
     G --> J[Continent Comparison]
 ```
-```mermaid
-flowchart TD
-    A[Open-Meteo REST API] --> B[10 Global Cities]
-    B --> C[Python Data Extraction]
-    C --> D[Pandas Data Transformation]
-    D --> E[SQLite Database]
-    E --> F[SQL Analytics and KPIs]
-    F --> G[Streamlit Dashboard]
-    G --> H[City Comparison]
-    G --> I[Country Comparison]
-    G --> J[Continent Comparison]
-```
-
-
 
 ## Architecture
 
@@ -44,16 +30,19 @@ flowchart TD
 Open-Meteo API → Python Extract → Pandas Transform → SQLite Load → SQL Queries → Streamlit Dashboard
 ```
 
-## Run Locally
+## Installations
 
 ```bash
 python -m venv venv
 venv\Scripts\activate   # Windows
+
 # source venv/bin/activate # Mac/Linux
 python3.11 -m venv .venv  
-source .venv/bin/activate   
+source .venv/bin/activate  
+
 pip install --upgrade pip  
 pip install -r requirements.txt
+
 python run_etl.py
 streamlit run app.py
 ```
