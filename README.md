@@ -31,7 +31,6 @@ Open-Meteo API → Python Extract → Pandas Transform → SQLite Load → SQL Q
 ```
 
 
-
 ## Installations
 
 ```bash
@@ -62,5 +61,13 @@ streamlit run app.py
 
 ## CV Description
 
-**WeatherFlow Analytics — Multi-City End-to-End ETL & Dashboard Project**  
-Built a full ETL pipeline using Python, Pandas, SQL, SQLite, and Streamlit. Extracted multi-city weather data from Open-Meteo API across Europe, Asia, Africa, North America, South America, and Oceania. Cleaned and transformed JSON data, stored city, country, and continent-level records in a relational database, wrote SQL queries for KPIs, and created an interactive dashboard to compare temperature, rainfall, and wind-speed trends across global cities.
+**WeatherFlow Analytics — Global Weather ETL & Business Intelligence Platform**
+
+Developed an end-to-end ETL pipeline integrating Open-Meteo REST API, Python, Pandas and SQLite to process weather forecast data across 10 cities and six continents. Implemented analytical SQL queries and interactive Streamlit dashboards for geographical comparisons, temperature trends, precipitation and wind-speed analysis.
+
+Technologies: Python, SQL, Pandas, SQLite, SQLAlchemy, REST API, Streamlit, Plotly, ETL, Git.
+
+This project complements your existing AI and telecommunications portfolio by demonstrating traditional data engineering, SQL and Business Intelligence skills, making it particularly relevant to Data Analyst, BI Analyst and Junior Data Engineer positions.
+
+**Future improvements**
+Historical Weather Data Integration next, because analysing historical data alongside forecasts will make this a considerably stronger data analytics portfolio project.
