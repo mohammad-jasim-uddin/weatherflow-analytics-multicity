@@ -29,6 +29,17 @@ flowchart TD
 ```text
 Open-Meteo API → Python Extract → Pandas Transform → SQLite Load → SQL Queries → Streamlit Dashboard
 ```
+## Dashboard Preview
+
+### Global Weather Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### City Comparison
+![City Comparison](screenshots/city-comparison.png)
+
+### Temperature Trends
+![Temperature](screenshots/temperature-trends.png)
+
 
 ## Installations
 
